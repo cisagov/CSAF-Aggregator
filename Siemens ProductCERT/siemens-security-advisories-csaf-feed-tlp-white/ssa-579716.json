@@ -12,7 +12,7 @@
     "notes": [
       {
         "category": "summary",
-        "text": "The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions.\n\nSiemens has released new versions for the affected products and recommends to update to the latest versions.",
+        "text": "The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions.\n\nSiemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available.",
         "title": "Summary"
       },
       {
@@ -51,7 +51,7 @@
     ],
     "title": "SSA-579716: Insufficient Session Expiration Vulnerability in Mendix Runtime",
     "tracking": {
-      "current_release_date": "2026-11-27T00:00:00.000Z",
+      "current_release_date": "2026-12-01T00:00:00.000Z",
       "generator": {
         "engine": {
           "name": "Siemens ProductCERT CSAF Generator",
@@ -66,10 +66,16 @@
           "legacy_version": "1.0",
           "number": "1",
           "summary": "Publication Date"
+        },
+        {
+          "date": "2026-12-01T00:00:00.000Z",
+          "legacy_version": "1.1",
+          "number": "2",
+          "summary": "Adjusted fix versions for all products."
         }
       ],
       "status": "interim",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -80,9 +86,9 @@
             "branches": [
               {
                 "category": "product_version_range",
-                "name": "vers:intdot/<10.24.29",
+                "name": "vers:all/*",
                 "product": {
-                  "name": "Mendix Runtime V10 < V10.24.29",
+                  "name": "Mendix Runtime V10",
                   "product_id": "1"
                 }
               }
@@ -108,9 +114,9 @@
             "branches": [
               {
                 "category": "product_version_range",
-                "name": "vers:intdot/<11.12.8",
+                "name": "vers:intdot/<11.12.9",
                 "product": {
-                  "name": "Mendix Runtime V11.12 < V11.12.8",
+                  "name": "Mendix Runtime V11.12 < V11.12.9",
                   "product_id": "3"
                 }
               }
@@ -122,9 +128,9 @@
             "branches": [
               {
                 "category": "product_version_range",
-                "name": "vers:intdot/<11.6.13",
+                "name": "vers:all/*",
                 "product": {
-                  "name": "Mendix Runtime V11.6 < V11.6.13",
+                  "name": "Mendix Runtime V11.6",
                   "product_id": "4"
                 }
               }
@@ -177,16 +183,16 @@
       },
       "remediations": [
         {
-          "category": "vendor_fix",
-          "details": "Update to V10.24.29 or later version",
+          "category": "none_available",
+          "details": "Currently no fix is available",
           "product_ids": [
-            "1"
-          ],
-          "url": "https://docs.mendix.com/releasenotes/studio-pro/10/"
+            "1",
+            "4"
+          ]
         },
         {
           "category": "vendor_fix",
-          "details": "Update to V11.12.8 or later version",
+          "details": "Update to V11.12.9 or later version",
           "product_ids": [
             "3"
           ],
@@ -199,14 +205,6 @@
             "2"
           ],
           "url": "https://docs.mendix.com/releasenotes/studio-pro/11/"
-        },
-        {
-          "category": "vendor_fix",
-          "details": "Update to V11.6.13 or later version",
-          "product_ids": [
-            "4"
-          ],
-          "url": "https://docs.mendix.com/releasenotes/studio-pro/11.6/"
         },
         {
           "category": "vendor_fix",

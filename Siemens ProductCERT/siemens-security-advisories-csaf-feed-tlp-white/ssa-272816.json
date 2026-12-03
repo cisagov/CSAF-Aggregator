@@ -12,7 +12,7 @@
     "notes": [
       {
         "category": "summary",
-        "text": "Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met:\n\n- An affected JVM. Including Java runtimes bundled inside products.\n- Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI\n- Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded()\n- A JIT-compiled decoder\n\nSiemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
+        "text": "Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met:\n\n- An affected JVM. Including Java runtimes bundled inside products.\n- Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI\n- Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded()\n- A JIT-compiled decoder\n\nSiemens has released new versions for the affected products and recommends to update to the latest versions.",
         "title": "Summary"
       },
       {
@@ -51,7 +51,7 @@
     ],
     "title": "SSA-272816: Java4Shell Vulnerability in Industrial Edge",
     "tracking": {
-      "current_release_date": "2026-11-23T00:00:00.000Z",
+      "current_release_date": "2026-12-01T00:00:00.000Z",
       "generator": {
         "engine": {
           "name": "Siemens ProductCERT CSAF Generator",
@@ -72,10 +72,16 @@
           "legacy_version": "1.1",
           "number": "2",
           "summary": "Adjusted Mitigation section"
+        },
+        {
+          "date": "2026-12-01T00:00:00.000Z",
+          "legacy_version": "1.2",
+          "number": "3",
+          "summary": "Added fix for Industrial Edge Management Pro V1, Industrial Edge Management Pro V2 and Industrial Edge Management Virtual"
         }
       ],
       "status": "interim",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -114,9 +120,9 @@
             "branches": [
               {
                 "category": "product_version_range",
-                "name": "vers:all/*",
+                "name": "vers:intdot/<1.15.21",
                 "product": {
-                  "name": "Industrial Edge Management Pro V1",
+                  "name": "Industrial Edge Management Pro V1 < V1.15.21",
                   "product_id": "3"
                 }
               }
@@ -128,9 +134,9 @@
             "branches": [
               {
                 "category": "product_version_range",
-                "name": "vers:all/*",
+                "name": "vers:intdot/<2.3.3",
                 "product": {
-                  "name": "Industrial Edge Management Pro V2",
+                  "name": "Industrial Edge Management Pro V2 < V2.3.3",
                   "product_id": "4"
                 }
               }
@@ -142,9 +148,9 @@
             "branches": [
               {
                 "category": "product_version_range",
-                "name": "vers:all/*",
+                "name": "vers:intdot/<3.0.3",
                 "product": {
-                  "name": "Industrial Edge Management Virtual",
+                  "name": "Industrial Edge Management Virtual < V3.0.3",
                   "product_id": "5"
                 }
               }
@@ -169,8 +175,8 @@
         {
           "label": "component_not_present",
           "product_ids": [
-            "2",
-            "1"
+            "1",
+            "2"
           ]
         }
       ],
@@ -203,13 +209,28 @@
           ]
         },
         {
-          "category": "none_available",
-          "details": "Currently no fix is available",
+          "category": "vendor_fix",
+          "details": "Update to V1.15.21 or later version",
           "product_ids": [
-            "3",
-            "4",
+            "3"
+          ],
+          "url": "https://iehub.eu1.edge.siemens.cloud/"
+        },
+        {
+          "category": "vendor_fix",
+          "details": "Update to V2.3.3 or later version",
+          "product_ids": [
+            "4"
+          ],
+          "url": "https://iehub.eu1.edge.siemens.cloud/"
+        },
+        {
+          "category": "vendor_fix",
+          "details": "Update to V3.0.3 or later version",
+          "product_ids": [
             "5"
-          ]
+          ],
+          "url": "https://iehub.eu1.edge.siemens.cloud/"
         }
       ],
       "scores": [

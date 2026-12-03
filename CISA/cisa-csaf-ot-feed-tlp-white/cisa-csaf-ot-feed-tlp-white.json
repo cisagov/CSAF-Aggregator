@@ -9,31 +9,171 @@
     "entry": [
       {
         "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json",
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-02.json",
           "type": "application/json"
         },
         "format": {
           "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
           "version": "2.0"
         },
-        "id": "ICSA-26-328-03",
+        "id": "ICSMA-26-335-02",
         "link": [
           {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json",
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-02.json",
             "rel": "self"
           },
           {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json.asc",
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-02.json.asc",
             "rel": "signature"
           },
           {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json.sha512",
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-02.json.sha512",
             "rel": "hash"
           }
         ],
-        "published": "2026-11-24T06:00:00.000000Z",
-        "title": "Danfoss AK-SM 8xxA Series",
-        "updated": "2026-11-24T06:00:00.000000Z"
+        "published": "2026-12-01T06:00:00.000000Z",
+        "title": "OFFIS DCMTK (DICOM Toolkit)",
+        "updated": "2026-12-01T06:00:00.000000Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-01.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "ICSMA-26-335-01",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-01.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-01.json.asc",
+            "rel": "signature"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsma-26-335-01.json.sha512",
+            "rel": "hash"
+          }
+        ],
+        "published": "2026-12-01T06:00:00.000000Z",
+        "title": "Nextgen Healthcare Mirth Connect",
+        "updated": "2026-12-01T06:00:00.000000Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-335-01.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "ICSA-26-335-01",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-335-01.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-335-01.json.asc",
+            "rel": "signature"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-335-01.json.sha512",
+            "rel": "hash"
+          }
+        ],
+        "published": "2026-12-01T06:00:00.000000Z",
+        "title": "WAGO OS Linux",
+        "updated": "2026-12-01T06:00:00.000000Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "ICSA-26-288-02",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json.asc",
+            "rel": "signature"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json.sha512",
+            "rel": "hash"
+          }
+        ],
+        "published": "2026-10-15T06:00:00.000000Z",
+        "title": "Guangzhou Juan IoT Technology EseeCloud",
+        "updated": "2026-11-30T16:56:41.125647Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "ICSA-26-106-02",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json.asc",
+            "rel": "signature"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json.sha512",
+            "rel": "hash"
+          }
+        ],
+        "published": "2026-04-16T06:00:00.000000Z",
+        "title": "Horner Automation Cscape and XL4, XL7 PLC",
+        "updated": "2026-11-30T16:56:41.125647Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "ICSA-26-099-02",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json.asc",
+            "rel": "signature"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json.sha512",
+            "rel": "hash"
+          }
+        ],
+        "published": "2026-04-09T06:00:00.000000Z",
+        "title": "GPL Odorizers GPL750",
+        "updated": "2026-11-30T16:56:41.125647Z"
       },
       {
         "content": {
@@ -62,6 +202,34 @@
         "published": "2026-11-10T08:00:00.000000Z",
         "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
         "updated": "2026-11-24T07:00:00.000000Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "ICSA-26-328-03",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json.asc",
+            "rel": "signature"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-328-03.json.sha512",
+            "rel": "hash"
+          }
+        ],
+        "published": "2026-11-24T06:00:00.000000Z",
+        "title": "Danfoss AK-SM 8xxA Series",
+        "updated": "2026-11-24T06:00:00.000000Z"
       },
       {
         "content": {
@@ -2721,34 +2889,6 @@
         ],
         "published": "2026-10-15T06:00:00.000000Z",
         "title": "Thermo Fisher Torrent Suite Software",
-        "updated": "2026-10-15T06:00:00.000000Z"
-      },
-      {
-        "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json",
-          "type": "application/json"
-        },
-        "format": {
-          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
-          "version": "2.0"
-        },
-        "id": "ICSA-26-288-02",
-        "link": [
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json",
-            "rel": "self"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json.asc",
-            "rel": "signature"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-288-02.json.sha512",
-            "rel": "hash"
-          }
-        ],
-        "published": "2026-10-15T06:00:00.000000Z",
-        "title": "Guangzhou Juan IoT Technology EseeCloud",
         "updated": "2026-10-15T06:00:00.000000Z"
       },
       {
@@ -12273,34 +12413,6 @@
       },
       {
         "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json",
-          "type": "application/json"
-        },
-        "format": {
-          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
-          "version": "2.0"
-        },
-        "id": "ICSA-26-106-02",
-        "link": [
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json",
-            "rel": "self"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json.asc",
-            "rel": "signature"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-02.json.sha512",
-            "rel": "hash"
-          }
-        ],
-        "published": "2026-04-16T06:00:00.000000Z",
-        "title": "Horner Automation Cscape and XL4, XL7 PLC",
-        "updated": "2026-04-16T06:00:00.000000Z"
-      },
-      {
-        "content": {
           "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-106-01.json",
           "type": "application/json"
         },
@@ -12690,34 +12802,6 @@
         "published": "2021-03-16T06:00:00.000000Z",
         "title": "GE UR Family (Update A)",
         "updated": "2026-04-16T06:00:00.000000Z"
-      },
-      {
-        "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json",
-          "type": "application/json"
-        },
-        "format": {
-          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
-          "version": "2.0"
-        },
-        "id": "ICSA-26-099-02",
-        "link": [
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json",
-            "rel": "self"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json.asc",
-            "rel": "signature"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/CISA/cisa-csaf-ot-feed-tlp-white/icsa-26-099-02.json.sha512",
-            "rel": "hash"
-          }
-        ],
-        "published": "2026-04-09T06:00:00.000000Z",
-        "title": "GPL Odorizers GPL750",
-        "updated": "2026-04-09T06:00:00.000000Z"
       },
       {
         "content": {
@@ -112492,6 +112576,6 @@
       }
     ],
     "title": "CISA CSAF OT feed (TLP:WHITE)",
-    "updated": "2026-11-27T17:53:05.168417Z"
+    "updated": "2026-12-03T09:53:20.918037Z"
   }
 }
