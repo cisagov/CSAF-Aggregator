@@ -9,6 +9,68 @@
     "entry": [
       {
         "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-272816",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-11-18T00:00:00Z",
+        "summary": {
+          "content": "Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. **For your system to be exposed to this vulnerability, all of the following conditions must be met:**\r\n\r\n- An affected JVM. Including Java runtimes bundled inside products.\r\n- Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI\r\n- Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded()\r\n- A JIT-compiled decoder\r\n\r\nSiemens has released new versions for the affected products and recommends to update to the latest versions."
+        },
+        "title": "Java4Shell Vulnerability in Industrial Edge",
+        "updated": "2026-12-01T00:00:00Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-579716",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-11-27T00:00:00Z",
+        "summary": {
+          "content": "The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions.\r\n\r\nSiemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available."
+        },
+        "title": "Insufficient Session Expiration Vulnerability in Mendix Runtime",
+        "updated": "2026-12-01T00:00:00Z"
+      },
+      {
+        "content": {
           "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-443410.json",
           "type": "application/json"
         },
@@ -67,37 +129,6 @@
           "content": "Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account.\r\n\r\nSiemens has released new versions for the affected products and recommends to update to the latest versions."
         },
         "title": "Improper Token Verification Vulnerability in Mendix OIDC Provider Module",
-        "updated": "2026-11-27T00:00:00Z"
-      },
-      {
-        "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json",
-          "type": "application/json"
-        },
-        "format": {
-          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
-          "version": "2.0"
-        },
-        "id": "SSA-579716",
-        "link": [
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json",
-            "rel": "self"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json.sha512",
-            "rel": "hash"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-579716.json.asc",
-            "rel": "signature"
-          }
-        ],
-        "published": "2026-11-27T00:00:00Z",
-        "summary": {
-          "content": "The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions.\r\n\r\nSiemens has released new versions for the affected products and recommends to update to the latest versions."
-        },
-        "title": "Insufficient Session Expiration Vulnerability in Mendix Runtime",
         "updated": "2026-11-27T00:00:00Z"
       },
       {
@@ -161,37 +192,6 @@
         },
         "title": "Node2Shell Vulnerability in Siemens Industrial Products",
         "updated": "2026-11-24T00:00:00Z"
-      },
-      {
-        "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json",
-          "type": "application/json"
-        },
-        "format": {
-          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
-          "version": "2.0"
-        },
-        "id": "SSA-272816",
-        "link": [
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json",
-            "rel": "self"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json.sha512",
-            "rel": "hash"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-272816.json.asc",
-            "rel": "signature"
-          }
-        ],
-        "published": "2026-11-18T00:00:00Z",
-        "summary": {
-          "content": "Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. **For your system to be exposed to this vulnerability, all of the following conditions must be met:**\r\n\r\n- An affected JVM. Including Java runtimes bundled inside products.\r\n- Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI\r\n- Untrusted Base64 reaching Base64.getDecoded() or getUrlDecoded()\r\n- A JIT-compiled decoder\r\n\r\nSiemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available."
-        },
-        "title": "Java4Shell Vulnerability in Industrial Edge",
-        "updated": "2026-11-23T00:00:00Z"
       },
       {
         "content": {
@@ -27265,6 +27265,6 @@
       }
     ],
     "title": "Siemens Security Advisories CSAF feed (TLP:WHITE)",
-    "updated": "2026-11-27T17:53:05.168417Z"
+    "updated": "2026-12-03T09:53:20.918037Z"
   }
 }
