@@ -51,7 +51,7 @@
     ],
     "title": "SSA-774070: NemesIIS and iis2bleed Vulnerabilities in Siemens Products",
     "tracking": {
-      "current_release_date": "2026-12-10T00:00:00.000Z",
+      "current_release_date": "2026-12-14T00:00:00.000Z",
       "generator": {
         "engine": {
           "name": "Siemens ProductCERT CSAF Generator",
@@ -72,10 +72,16 @@
           "legacy_version": "1.1",
           "number": "2",
           "summary": "Added Desigo CC family V10 to the list of affected products"
+        },
+        {
+          "date": "2026-12-14T00:00:00.000Z",
+          "legacy_version": "1.2",
+          "number": "3",
+          "summary": "Added SENTRON Powermanager V8, V9, and V10 to the list of affected products"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -130,8 +136,50 @@
                 "category": "product_version_range",
                 "name": "vers:all/*",
                 "product": {
-                  "name": "SiPass",
+                  "name": "SENTRON Powermanager V10",
                   "product_id": "4"
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SENTRON Powermanager V10"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "vers:all/*",
+                "product": {
+                  "name": "SENTRON Powermanager V8",
+                  "product_id": "5"
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SENTRON Powermanager V8"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "vers:all/*",
+                "product": {
+                  "name": "SENTRON Powermanager V9",
+                  "product_id": "6"
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "SENTRON Powermanager V9"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "vers:all/*",
+                "product": {
+                  "name": "SiPass",
+                  "product_id": "7"
                 }
               }
             ],
@@ -145,7 +193,7 @@
                 "name": "vers:all/*",
                 "product": {
                   "name": "SIPORT",
-                  "product_id": "5"
+                  "product_id": "8"
                 }
               }
             ],
@@ -159,7 +207,7 @@
                 "name": "vers:all/*",
                 "product": {
                   "name": "Siveillance Video",
-                  "product_id": "6"
+                  "product_id": "9"
                 }
               }
             ],
@@ -192,7 +240,10 @@
           "2",
           "3",
           "4",
-          "6"
+          "5",
+          "6",
+          "7",
+          "9"
         ]
       },
       "remediations": [
@@ -204,7 +255,10 @@
             "2",
             "3",
             "4",
-            "6"
+            "5",
+            "6",
+            "7",
+            "9"
           ]
         },
         {
@@ -215,7 +269,10 @@
             "2",
             "3",
             "4",
-            "6"
+            "5",
+            "6",
+            "7",
+            "9"
           ]
         },
         {
@@ -226,7 +283,10 @@
             "2",
             "3",
             "4",
-            "6"
+            "5",
+            "6",
+            "7",
+            "9"
           ]
         }
       ],
@@ -243,7 +303,10 @@
             "2",
             "3",
             "4",
-            "6"
+            "5",
+            "6",
+            "7",
+            "9"
           ]
         }
       ],
@@ -269,7 +332,10 @@
           "3",
           "4",
           "5",
-          "6"
+          "6",
+          "7",
+          "8",
+          "9"
         ]
       },
       "remediations": [
@@ -282,7 +348,10 @@
             "3",
             "4",
             "5",
-            "6"
+            "6",
+            "7",
+            "8",
+            "9"
           ]
         },
         {
@@ -294,7 +363,10 @@
             "3",
             "4",
             "5",
-            "6"
+            "6",
+            "7",
+            "8",
+            "9"
           ]
         },
         {
@@ -306,7 +378,10 @@
             "3",
             "4",
             "5",
-            "6"
+            "6",
+            "7",
+            "8",
+            "9"
           ]
         },
         {
@@ -317,14 +392,17 @@
             "2",
             "3",
             "4",
-            "6"
+            "5",
+            "6",
+            "7",
+            "9"
           ]
         },
         {
           "category": "vendor_fix",
           "details": "Install the latest Windows security updates via Windows Update.",
           "product_ids": [
-            "5"
+            "8"
           ]
         }
       ],
@@ -342,7 +420,10 @@
             "3",
             "4",
             "5",
-            "6"
+            "6",
+            "7",
+            "8",
+            "9"
           ]
         }
       ],
