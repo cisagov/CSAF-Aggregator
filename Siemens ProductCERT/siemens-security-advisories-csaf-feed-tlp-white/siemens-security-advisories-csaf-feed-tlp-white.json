@@ -9,6 +9,161 @@
     "entry": [
       {
         "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-282898.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-282898",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-282898.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-282898.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-282898.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-12-16T00:00:00Z",
+        "summary": {
+          "content": "Mendix Forgot Password Module contains an insufficiently protected credential vulnerability that could allow an attacker to take over the account of a user who is completing a password reset.\r\n\r\nSiemens has released a new version for Mendix Forgot Password and recommends to update to the latest version."
+        },
+        "title": "Insufficiently Protected Credential Vulnerability in Mendix Forgot Password Module",
+        "updated": "2026-12-16T00:00:00Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-376555.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-376555",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-376555.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-376555.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-376555.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-12-16T00:00:00Z",
+        "summary": {
+          "content": "SICAM FSI Manager before V1.5.0 contains a Hard-Coded Authentication Bypass that could allow an attacker to remotely execute arbitrary code.\r\n\r\nSiemens has released a new version for SICAM FSI Manager and recommends to update to the latest version."
+        },
+        "title": "Hard-Coded Credentials Authentication Bypass in SICAM FSI Manager Before V1.5.0",
+        "updated": "2026-12-16T00:00:00Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-750527.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-750527",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-750527.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-750527.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-750527.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-12-16T00:00:00Z",
+        "summary": {
+          "content": "The installer of Siemens Software Center loads dynamic-link libraries (DLLs) from an uncontrolled search path. This could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.\r\n\r\nSiemens has released a new version for Siemens Software Center and recommends to update to the latest version."
+        },
+        "title": "DLL Sideloading Vulnerability in Siemens Software Center Installer",
+        "updated": "2026-12-16T00:00:00Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-944461.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-944461",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-944461.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-944461.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-944461.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-12-15T00:00:00Z",
+        "summary": {
+          "content": "The products listed below contain an SSH vulnerability. The vulnerability could allow a secret extraction.\r\n\r\nSiemens has released a new version for Siveillance Intrusion MP3 and recommends to update to the latest version. Siemens recommends specific mitigations for products where fixes are not or not yet available.\r\n\r\nIn accordance with EN 50131 standards, please contact your local Siemens service for a Software Update."
+        },
+        "title": "SSH Vulnerability in Siveillance Intrusion",
+        "updated": "2026-12-15T00:00:00Z"
+      },
+      {
+        "content": {
+          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json",
+          "type": "application/json"
+        },
+        "format": {
+          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
+          "version": "2.0"
+        },
+        "id": "SSA-774070",
+        "link": [
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json",
+            "rel": "self"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json.sha512",
+            "rel": "hash"
+          },
+          {
+            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json.asc",
+            "rel": "signature"
+          }
+        ],
+        "published": "2026-12-10T00:00:00Z",
+        "summary": {
+          "content": "Two vulnerabilities affecting Microsoft components commonly used with Internet Information Services (IIS) have been published, commonly referred to as \"NemesIIS\" (CVE-2026-142748) and \"iis2bleed\" (CVE-2026-145705). NemesIIS is an improper control of code generation ('code injection') vulnerability in the .NET Framework that could allow an unauthenticated remote attacker to execute arbitrary code. iis2bleed is an out-of-bounds read in Windows HTTP.sys that could allow an unauthenticated remote attacker to disclose information. This advisory covers the status of impact of various Siemens software products.\r\n\r\nSiemens recommends to apply the available updates and countermeasures."
+        },
+        "title": "NemesIIS and iis2bleed Vulnerabilities in Siemens Products",
+        "updated": "2026-12-14T00:00:00Z"
+      },
+      {
+        "content": {
           "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-100665.json",
           "type": "application/json"
         },
@@ -67,37 +222,6 @@
           "content": "SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected.\r\n\r\nSiemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available."
         },
         "title": "Two Vulnerabilities in SIMATIC S7 PLC Web Server",
-        "updated": "2026-12-10T00:00:00Z"
-      },
-      {
-        "content": {
-          "src": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json",
-          "type": "application/json"
-        },
-        "format": {
-          "schema": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json",
-          "version": "2.0"
-        },
-        "id": "SSA-774070",
-        "link": [
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json",
-            "rel": "self"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json.sha512",
-            "rel": "hash"
-          },
-          {
-            "href": "https://raw.githubusercontent.com/cisagov/CSAF-Aggregator/develop/Siemens%20ProductCERT/siemens-security-advisories-csaf-feed-tlp-white/ssa-774070.json.asc",
-            "rel": "signature"
-          }
-        ],
-        "published": "2026-12-10T00:00:00Z",
-        "summary": {
-          "content": "Two vulnerabilities affecting Microsoft components commonly used with Internet Information Services (IIS) have been published, commonly referred to as \"NemesIIS\" (CVE-2026-142748) and \"iis2bleed\" (CVE-2026-145705). NemesIIS is an improper control of code generation ('code injection') vulnerability in the .NET Framework that could allow an unauthenticated remote attacker to execute arbitrary code. iis2bleed is an out-of-bounds read in Windows HTTP.sys that could allow an unauthenticated remote attacker to disclose information. This advisory covers the status of impact of various Siemens software products.\r\n\r\nSiemens recommends to apply the available updates and countermeasures."
-        },
-        "title": "NemesIIS and iis2bleed Vulnerabilities in Siemens Products",
         "updated": "2026-12-10T00:00:00Z"
       },
       {
@@ -27699,6 +27823,6 @@
       }
     ],
     "title": "Siemens Security Advisories CSAF feed (TLP:WHITE)",
-    "updated": "2026-12-12T01:13:50.208593Z"
+    "updated": "2026-12-16T18:40:43.369002Z"
   }
 }
